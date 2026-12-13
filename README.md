@@ -32,7 +32,7 @@ The project focuses on requirements traceability, automated verification, and hu
 | Virtual Environment | venv_avionics_ai |
 | Version Control | Git, GitHub |
 | AI Coding Assistant | OpenAI Codex |
-| Documentation | Markdown, Notion |
+| Documentation | Markdown |
 | Operating System | Windows |
 | LLM | TBD |
 
