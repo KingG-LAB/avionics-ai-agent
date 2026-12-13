@@ -80,6 +80,16 @@ The pilot examined how the learning stages connect, where learners may face diff
 
 [자체 교육 품질 평가 보고서 | Educational Quality Evaluation Report](project_evaluation/05_EVALUATION_REPORT.md)
 
+### 4.6 추가 제출 산출물 범위 | Additional Artifact Scope
+
+추가 제출 대상으로 확인한 소프트웨어는 요구사항 근거 검증 모듈(avagent/evidence.py), 모델 응답 저장·재생 모듈(avagent/gateway.py), 로컬 Ollama 연결 모듈(avagent/local_llm.py)과 패키지 초기화 파일(avagent/__init__.py)입니다. 개발 환경 안내 문서(DEV_SETUP.md)를 함께 포함할 예정입니다.
+
+The additional submission is limited to evidence validation (avagent/evidence.py), model-response recording and replay (avagent/gateway.py), a local Ollama client (avagent/local_llm.py), package initialization (avagent/__init__.py), and the development setup guide (DEV_SETUP.md).
+
+선정한 Python 모듈은 표준 라이브러리만 사용합니다. 로컬 모델을 실제로 호출하려면 별도로 실행 중인 Ollama와 설치된 로컬 모델이 필요합니다. 개별 모듈은 가상 입력과 모의 응답으로 확인했습니다. 이번 제출은 범용 모듈과 교육 평가 자료의 부분 제출이며, 전체 프로젝트 구현·통합 및 공식 최종 검증의 상태는 위 4.4절에 기록했습니다.
+
+The selected Python modules use only the standard library. Live local inference requires a running Ollama service and an installed local model. The modules were checked with synthetic inputs and mocked replies. This submission covers selected modules and educational evaluation artifacts. Section 4.4 describes the scope and status of full project integration and formal verification.
+
 ## 5. 면책 및 적용 범위 | Disclaimer and Scope
 
 본 프로젝트는 교육 및 학습을 목적으로 진행되며, 실제 항공전자 장비의 운용이나 비행 소프트웨어 인증을 목적으로 하지 않습니다.
