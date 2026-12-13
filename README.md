@@ -38,7 +38,39 @@ The project focuses on requirements traceability, automated verification, and hu
 
 ## 4. 진행 상태 | Project Status
 
-Under Development (개발 진행 중)
+**개인 교육 파일럿 · 부분 수행 | Individual educational pilot · partial completion**
+
+### 4.1 파일럿 참여 목적 | Pilot Purpose
+
+교육 참여자의 관점에서 프로젝트를 경험하고, 단계별 활동이 어떻게 연결되는지, 어떤 활동이 학습에 도움이 되는지, 어느 지점에서 추가 안내와 지원이 필요한지 살펴봤습니다.
+
+The pilot explored the project from a learner's perspective to understand how the stages connect, what supports learning, and where additional guidance or support may be needed.
+
+### 4.2 직접 수행 및 AI 지원 범위 | Work Performed and AI Support
+
+**직접 수행 | Performed directly**
+
+정상 입력과 오류가 포함된 입력으로 명세 구조화를 실행하고, 개발용 질의로 검색을 실행했습니다. 검색 결과가 원문 근거를 가리키는 사례를 직접 조회했습니다. 요구사항과 기능의 관계를 논의하고 검증 결과를 표시한 대시보드도 확인했습니다.
+
+The pilot tester ran specification parsing with valid and intentionally invalid inputs, ran retrieval with development queries, and followed a retrieved result back to its source. The tester also discussed how requirements map to functions and reviewed a dashboard showing verification results.
+
+**AI 지원 | AI-assisted work**
+
+AI는 개념 설명과 설계 초안 작성에 쓰였으며, 일부 모델·코드·검증 도구의 작성과 로컬 확인에도 사용됐습니다. 일부 학습 실습에는 가상 자료와 모의 실행 결과를 사용했습니다.
+
+AI helped explain concepts and draft the design. It also assisted with partial models, code, verification tooling, and local checks. Some learning exercises used fictional data and simulated results.
+
+### 4.3 확인 결과와 학습 경험 | Observed Results and Learning
+
+명세 구조화에서 정상 입력과 오류 입력이 서로 다른 판정과 종료 코드로 구분되는 것을 확인했습니다. 검색 결과를 원문과 대조하고 관련 요구사항을 함께 읽으면서, 개별 요구사항이 상위 목적과 설계 판단으로 이어지는 흐름을 살펴봤습니다.
+
+Parsing produced different validation outcomes and exit codes for valid and invalid inputs. Tracing a search result to its source and reading related requirements together helped the tester see how individual requirements inform higher-level objectives and design decisions.
+
+### 4.4 미수행·미검증 범위 | Unperformed and Unverified Work
+
+전체 시스템 통합과 공식 최종 검증은 **미완료**입니다. 후반 단계는 부분 설계, 로컬 검증과 모의 실습 범위에서 확인했으며, 전문 지도와 승인된 환경이 필요한 활동은 미수행으로 남아 있습니다. 확인 결과는 이 개인 파일럿에서 수행한 환경과 사례에 한정됩니다.
+
+Full system integration and formal final verification remain **incomplete**. Later stages were explored through partial design, local checks, and simulated exercises. Activities requiring specialist supervision and an approved environment were left unperformed. The findings apply to the cases and conditions observed in this individual pilot.
 
 ## 5. 면책 및 적용 범위 | Disclaimer and Scope
 
