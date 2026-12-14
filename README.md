@@ -90,6 +90,28 @@ The additional submission is limited to evidence validation (avagent/evidence.py
 
 The selected Python modules use only the standard library. Live local inference requires a running Ollama service and an installed local model. The modules were checked with synthetic inputs and mocked replies. This submission covers selected modules and educational evaluation artifacts. Section 4.4 describes the scope and status of full project integration and formal verification.
 
+### 4.7 파일럿 수행 경험 | Pilot Experience
+
+**직접 수행 | Performed directly**
+
+정상 입력과 오류가 포함된 입력으로 명세 구조화와 검증을 실행하고 결과를 확인했습니다. 개발용 질의로 문서 검색을 실행한 뒤, 검색 결과에서 원문 근거까지 따라가 내용을 대조했습니다.
+
+I ran specification parsing and validation with valid and invalid inputs. I also ran retrieval on development queries and traced a search result back to its source for comparison.
+
+**AI 지원 | AI assistance**
+
+AI는 개념 이해, 요구사항 간 연결 후보 정리, 설계 초안 및 후반부 일부 확인을 지원했습니다. 직접 실행한 결과와 AI의 제안·확인 내용은 구분해 기록했습니다.
+
+AI supported concept learning, helped identify possible links between requirements, and assisted with design drafts and some later checks. I recorded my own runs separately from AI suggestions and checks.
+
+**학습과 검증 범위 | Learning and verification scope**
+
+검색 결과에서 원문 근거를 찾고, 어떤 요구사항이 설계와 시험에 연결되는지 설명하는 연습을 했습니다. 확인 범위는 직접 실행한 초기 단계와 일부 검토에 한정됩니다. 전체 통합은 미완료이며 공식 최종 검증은 미검증입니다.
+
+I practiced tracing retrieval results to source evidence and explaining how requirements connect to design and testing. My findings cover the early stages I ran and the limited checks I reviewed. Full integration remains incomplete, and formal final verification remains unverified.
+
+[파일럿 수행 보고서 | Pilot Experience Report](docs/REPORT.md) · [산출물 검토 원칙 | Artifact Review Principles](docs/REVIEW_PROCEDURE.md)
+
 ## 5. 면책 및 적용 범위 | Disclaimer and Scope
 
 본 프로젝트는 교육 및 학습을 목적으로 진행되며, 실제 항공전자 장비의 운용이나 비행 소프트웨어 인증을 목적으로 하지 않습니다.
