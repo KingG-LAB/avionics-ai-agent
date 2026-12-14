@@ -110,7 +110,7 @@ AI supported concept learning, helped identify possible links between requiremen
 
 I practiced tracing retrieval results to source evidence and explaining how requirements connect to design and testing. My findings cover the early stages I ran and the limited checks I reviewed. Full integration remains incomplete, and formal final verification remains unverified.
 
-[파일럿 수행 보고서 | Pilot Experience Report](docs/REPORT.md) · [산출물 검토 원칙 | Artifact Review Principles](docs/REVIEW_PROCEDURE.md)
+[파일럿 수행 보고서 | Pilot Experience Report](docs/REPORT.md)
 
 ## 5. 면책 및 적용 범위 | Disclaimer and Scope
 
